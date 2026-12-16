@@ -1,6 +1,16 @@
-# MFGA - 霞鹜文楷屏幕阅读版
+# MFGA - 霞鹜文楷屏幕阅读版（取消红 1 版）
 
 基于 MFGA 与「霞鹜文楷屏幕阅读版」定制的 Android 全局字体模块（支持 Magisk / KernelSU / APatch），保留原版字体覆盖与排版特性，**取消了时钟、月份、电话号中数字 `1` 自动变红的改动**。
+
+## 字体显示预览
+
+> 以下预览均直接使用本模块内置的真实字体文件（`400.ttf`、`700.ttf`、`Roboto-Regular.ttf`、`DroidSansMonoitalic.ttf`、`AppleColorEmoji.ttf`）渲染生成。
+
+### 综合效果预览
+![MFGA 霞鹜文楷屏幕阅读版字体预览](font-preview.png)
+
+### 红 `1` 取消前后对比
+![红 1 取消前后实际渲染对比](red-one-compare.png)
 
 ## 下载与安装
 
